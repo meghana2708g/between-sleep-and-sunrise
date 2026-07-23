@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="An anonymous archive of vivid dreams, lucid worlds, and places that disappear after waking." />
+  <title>Between Sleep and Sunrise</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home">BSS</a>
+    <nav aria-label="Primary navigation">
+      <a href="#archive">Dream Archive</a>
+      <a href="#dreamscape">Dreamscape</a>
+      <a href="#patterns">Patterns</a>
+      <a href="#about">About</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="moon" aria-hidden="true"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow">AN ANONYMOUS DREAM ARCHIVE</p>
+        <h1>Between Sleep<br />and Sunrise</h1>
+        <p class="tagline">Stories from the other side of sleep.</p>
+        <p class="intro">A collection of vivid dreams, lucid worlds, recurring places, and the strange details that survive the morning.</p>
+        <a class="primary-button" href="#archive">Enter the Dreamscape</a>
+      </div>
+      <div class="scroll-cue" aria-hidden="true">Scroll to wake</div>
+    </section>
+
+    <section class="archive section" id="archive">
+      <div class="section-heading reveal">
+        <p class="eyebrow">THE LATEST RECORDS</p>
+        <h2>Dream Archive</h2>
+        <p>Some dreams feel like stories. Others feel like places I have visited before.</p>
+      </div>
+
+      <div class="filter-bar reveal" role="group" aria-label="Filter dream entries">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="lucid">Lucid</button>
+        <button class="filter" data-filter="recurring">Recurring</button>
+        <button class="filter" data-filter="non-lucid">Non-lucid</button>
+      </div>
+
+      <div class="dream-grid" id="dreamGrid">
+        <article class="dream-card reveal" data-category="lucid recurring">
+          <div class="card-topline"><span>Record 012</span><span>Lucid · 9/10</span></div>
+          <h3>The City Beneath the Water</h3>
+          <p class="excerpt">The streets were submerged, yet everyone moved as though breathing underwater had always been natural.</p>
+          <div class="tags"><span>Water</span><span>Blue light</span><span>Recurring place</span></div>
+          <button class="read-button" data-dream="city">Read the dream</button>
+        </article>
+
+        <article class="dream-card reveal" data-category="lucid">
+  <div class="card-topline">
+    <span>Record 001</span>
+    <span>Lucid · 10/10</span>
+  </div>
+
+  <h3>The Final Getaway</h3>
+
+  <p class="excerpt">
+    A dream vacation turns into a surreal apocalypse filled with reunion,
+    survival, heartbreak, and one final haunting moment at a family dinner table.
+  </p>
+
+  <div class="tags">
+            <span>Tropical town</span>
+            <span>Waterfall</span>
+            <span>Apocalypse</span>
+            <span>Family</span>
+        </div>
+
+          <button class="read-button" data-dream="finalGetaway">
+              Read the dream
+          </button>
+        </article>
+
+        <article class="dream-card reveal" data-category="non-lucid">
+          <div class="card-topline"><span>Record 011</span><span>Non-lucid · 8/10</span></div>
+          <h3>The Train Beyond the Mountains</h3>
+          <p class="excerpt">Every passenger knew where the train was going except me, and none of the windows reflected my face.</p>
+          <div class="tags"><span>Train</span><span>Mountains</span><span>Mirrors</span></div>
+          <button class="read-button" data-dream="train">Read the dream</button>
+        </article>
+
+        <article class="dream-card reveal" data-category="lucid">
+          <div class="card-topline"><span>Record 010</span><span>Lucid · 10/10</span></div>
+          <h3>The Town Where Morning Never Came</h3>
+          <p class="excerpt">The clocks stopped at 4:17, but the sky kept changing colors as if sunrise had forgotten how to arrive.</p>
+          <div class="tags"><span>Clocks</span><span>Coastal town</span><span>Dawn</span></div>
+          <button class="read-button" data-dream="town">Read the dream</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="dreamscape section" id="dreamscape">
+      <div class="section-heading reveal">
+        <p class="eyebrow">PLACES I HAVE DREAMED</p>
+        <h2>The Dreamscape</h2>
+        <p>A map of recurring locations that do not exist anywhere else.</p>
+      </div>
+
+      <div class="constellation reveal" aria-label="Dream locations">
+        <button class="location location-one" data-place="The Floating City">The Floating City</button>
+        <button class="location location-two" data-place="The Endless Hotel">The Endless Hotel</button>
+        <button class="location location-three" data-place="The Red Forest">The Red Forest</button>
+        <button class="location location-four" data-place="The Underground Station">The Underground Station</button>
+        <button class="location location-five" data-place="The Shore Before Dawn">The Shore Before Dawn</button>
+        <button class="location location-six" data-place="The Tropical City">The Tropical City</button>
+        <div class="map-message" id="mapMessage">Select a place to reveal its memory.</div>
+      </div>
+    </section>
+
+    <section class="patterns section" id="patterns">
+      <div class="section-heading reveal">
+        <p class="eyebrow">THE SHAPE OF THE NIGHT</p>
+        <h2>Dream Patterns</h2>
+      </div>
+      <div class="stats-grid">
+        <div class="stat reveal"><strong>68%</strong><span>Lucid dreams</span></div>
+        <div class="stat reveal"><strong>8.7</strong><span>Average vividness</span></div>
+        <div class="stat reveal"><strong>14</strong><span>Recurring places</span></div>
+        <div class="stat reveal"><strong>Water</strong><span>Most frequent symbol</span></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-card reveal">
+        <p class="eyebrow">ABOUT THE ARCHIVE</p>
+        <h2>Recorded by The Dreamer</h2>
+        <p>I am an anonymous lucid dreamer who experiences dreams with unusual clarity, detail, and continuity. This archive is an attempt to preserve those places before the morning changes them.</p>
+        <p>Names, locations, and identifying details are altered. What remains is the dream itself.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <span>Between Sleep and Sunrise</span>
+    <span>Stories from the other side of sleep.</span>
+  </footer>
+
+  <dialog id="dreamDialog">
+    <button class="close-dialog" aria-label="Close dream">×</button>
+    <p class="eyebrow" id="dialogMeta"></p>
+    <h2 id="dialogTitle"></h2>
+    <div id="dialogContent"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
